@@ -5,7 +5,7 @@
         "Punchline":  "A modular home for optional Dalamud features, with independent switches and traceable sources.",
         "Description":  "A modular host for optional Dalamud features adapted from other plugins. Every feature is a separate module with its own switch and settings, while its upstream plugin, repository and reviewed version are recorded for traceable updates.",
         "InternalName":  "AzusSecretVault",
-        "AssemblyVersion":  "1.0.24.0",
+        "AssemblyVersion":  "1.0.25.0",
         "RepoUrl":  "https://github.com/TheNeofite/AzusSecretVault",
         "IconUrl":  "https://raw.githubusercontent.com/TheNeofite/AzusSecretVault/main/images/icon.png",
         "ApplicableVersion":  "any",
@@ -22,10 +22,10 @@
         "LoadPriority":  0,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  3,
-        "LastUpdate":  1797686933,
-        "DownloadLinkInstall":  "https://github.com/TheNeofite/AzusSecretVault/releases/download/1.0.24.0/AzusSecretVault-1.0.24.0.zip",
-        "DownloadLinkUpdate":  "https://github.com/TheNeofite/AzusSecretVault/releases/download/1.0.24.0/AzusSecretVault-1.0.24.0.zip"
+        "DownloadCount":  0,
+        "LastUpdate":  1797810815,
+        "DownloadLinkInstall":  "https://github.com/TheNeofite/AzusSecretVault/releases/download/1.0.25.0/AzusSecretVault-1.0.25.0.zip",
+        "DownloadLinkUpdate":  "https://github.com/TheNeofite/AzusSecretVault/releases/download/1.0.25.0/AzusSecretVault-1.0.25.0.zip"
     },
     {
         "Author":  "Neofite",
@@ -33,7 +33,7 @@
         "Punchline":  "Watches PaissaDB for open housing plots and alerts you when a favorite is available.",
         "Description":  "Watches the public PaissaDB housing API for open plots on your server and notifies you in game when a plot matches your district and size filter. Favorite plots open a non-modal reminder window.",
         "InternalName":  "HousingAlert",
-        "AssemblyVersion":  "1.0.5.0",
+        "AssemblyVersion":  "1.0.6.0",
         "RepoUrl":  "https://github.com/TheNeofite/HousingAlert",
         "IconUrl":  "https://raw.githubusercontent.com/TheNeofite/HousingAlert/main/images/icon.png",
         "ApplicableVersion":  "any",
@@ -49,10 +49,10 @@
         "LoadPriority":  0,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  4,
-        "LastUpdate":  1797686252,
-        "DownloadLinkInstall":  "https://github.com/TheNeofite/HousingAlert/releases/download/1.0.5.0/HousingAlert-1.0.5.0.zip",
-        "DownloadLinkUpdate":  "https://github.com/TheNeofite/HousingAlert/releases/download/1.0.5.0/HousingAlert-1.0.5.0.zip"
+        "DownloadCount":  0,
+        "LastUpdate":  1797810815,
+        "DownloadLinkInstall":  "https://github.com/TheNeofite/HousingAlert/releases/download/1.0.6.0/HousingAlert-1.0.6.0.zip",
+        "DownloadLinkUpdate":  "https://github.com/TheNeofite/HousingAlert/releases/download/1.0.6.0/HousingAlert-1.0.6.0.zip"
     },
     {
         "Author":  "Neofite",
@@ -60,7 +60,7 @@
         "Punchline":  "See where your AoE actually lands - circles, cones and lines drawn in the game world.",
         "Description":  "Shows the area of effect of the action you are using directly in the game world. Circles, cones and lines are projected onto the ground, so you can see exactly where an attack, a heal or a ground-targeted effect will land - before it happens. Supports point blank and targeted circles, directional cones and lines, ground targeted effects, pet and summon actions, casting previews and long lasting effects such as Liturgy of the Bell or Asylum.",
         "InternalName":  "ActionEffectRangeReborn",
-        "AssemblyVersion":  "1.0.2.0",
+        "AssemblyVersion":  "1.0.3.0",
         "RepoUrl":  "https://github.com/TheNeofite/ActionEffectRangeReborn",
         "IconUrl":  "https://raw.githubusercontent.com/TheNeofite/ActionEffectRangeReborn/main/images/icon.png",
         "ApplicableVersion":  "any",
@@ -79,9 +79,9 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  1797807930,
-        "DownloadLinkInstall":  "https://github.com/TheNeofite/ActionEffectRangeReborn/releases/download/1.0.2.0/ActionEffectRangeReborn-1.0.2.0.zip",
-        "DownloadLinkUpdate":  "https://github.com/TheNeofite/ActionEffectRangeReborn/releases/download/1.0.2.0/ActionEffectRangeReborn-1.0.2.0.zip"
+        "LastUpdate":  1797810815,
+        "DownloadLinkInstall":  "https://github.com/TheNeofite/ActionEffectRangeReborn/releases/download/1.0.3.0/ActionEffectRangeReborn-1.0.3.0.zip",
+        "DownloadLinkUpdate":  "https://github.com/TheNeofite/ActionEffectRangeReborn/releases/download/1.0.3.0/ActionEffectRangeReborn-1.0.3.0.zip"
     },
     {
         "Author":  "Neofite",
@@ -89,7 +89,7 @@
         "Punchline":  "Auto-manage empire mannequin operations",
         "Description":  "Manage empire operations: stock mannequins and buy items based on AutoRetainer characters",
         "InternalName":  "EmpireManager",
-        "AssemblyVersion":  "1.2.1.21",
+        "AssemblyVersion":  "1.2.2.0",
         "RepoUrl":  "https://github.com/TheNeofite/EmpireManager",
         "IconUrl":  "https://raw.githubusercontent.com/TheNeofite/EmpireManager/main/images/icon.png",
         "ApplicableVersion":  "any",
@@ -107,9 +107,9 @@
         "LoadPriority":  0,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  4,
-        "LastUpdate":  1797686252,
-        "DownloadLinkInstall":  "https://github.com/TheNeofite/EmpireManager/releases/download/1.2.1.21/EmpireManager-1.2.1.21.zip",
-        "DownloadLinkUpdate":  "https://github.com/TheNeofite/EmpireManager/releases/download/1.2.1.21/EmpireManager-1.2.1.21.zip"
+        "DownloadCount":  0,
+        "LastUpdate":  1797810815,
+        "DownloadLinkInstall":  "https://github.com/TheNeofite/EmpireManager/releases/download/1.2.2.0/EmpireManager-1.2.2.0.zip",
+        "DownloadLinkUpdate":  "https://github.com/TheNeofite/EmpireManager/releases/download/1.2.2.0/EmpireManager-1.2.2.0.zip"
     }
 ]
