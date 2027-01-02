@@ -22,7 +22,7 @@
         "LoadPriority":  0,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  0,
+        "DownloadCount":  2,
         "LastUpdate":  1798720469,
         "DownloadLinkInstall":  "https://github.com/TheNeofite/AzusSecretVault/releases/download/1.0.28.0/AzusSecretVault-1.0.28.0.zip",
         "DownloadLinkUpdate":  "https://github.com/TheNeofite/AzusSecretVault/releases/download/1.0.28.0/AzusSecretVault-1.0.28.0.zip"
@@ -49,7 +49,7 @@
         "LoadPriority":  0,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  3,
+        "DownloadCount":  4,
         "LastUpdate":  1798022602,
         "DownloadLinkInstall":  "https://github.com/TheNeofite/HousingAlert/releases/download/1.0.7.0/HousingAlert-1.0.7.0.zip",
         "DownloadLinkUpdate":  "https://github.com/TheNeofite/HousingAlert/releases/download/1.0.7.0/HousingAlert-1.0.7.0.zip"
@@ -78,7 +78,7 @@
         "LoadPriority":  0,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  6,
+        "DownloadCount":  7,
         "LastUpdate":  1797810815,
         "DownloadLinkInstall":  "https://github.com/TheNeofite/ActionEffectRangeReborn/releases/download/1.0.3.0/ActionEffectRangeReborn-1.0.3.0.zip",
         "DownloadLinkUpdate":  "https://github.com/TheNeofite/ActionEffectRangeReborn/releases/download/1.0.3.0/ActionEffectRangeReborn-1.0.3.0.zip"
@@ -89,7 +89,7 @@
         "Punchline":  "Auto-manage empire mannequin operations",
         "Description":  "Manage empire operations: stock mannequins and buy items based on AutoRetainer characters",
         "InternalName":  "EmpireManager",
-        "AssemblyVersion":  "1.2.2.0",
+        "AssemblyVersion":  "1.3.0.0",
         "RepoUrl":  "https://github.com/TheNeofite/EmpireManager",
         "IconUrl":  "https://raw.githubusercontent.com/TheNeofite/EmpireManager/main/images/icon.png",
         "ApplicableVersion":  "any",
@@ -107,9 +107,9 @@
         "LoadPriority":  0,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadCount":  5,
-        "LastUpdate":  1797810815,
-        "DownloadLinkInstall":  "https://github.com/TheNeofite/EmpireManager/releases/download/1.2.2.0/EmpireManager-1.2.2.0.zip",
-        "DownloadLinkUpdate":  "https://github.com/TheNeofite/EmpireManager/releases/download/1.2.2.0/EmpireManager-1.2.2.0.zip"
+        "DownloadCount":  0,
+        "LastUpdate":  1798898416,
+        "DownloadLinkInstall":  "https://github.com/TheNeofite/EmpireManager/releases/download/1.3.0.0/EmpireManager-1.3.0.0.zip",
+        "DownloadLinkUpdate":  "https://github.com/TheNeofite/EmpireManager/releases/download/1.3.0.0/EmpireManager-1.3.0.0.zip"
     }
 ]
